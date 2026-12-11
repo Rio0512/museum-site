@@ -5,7 +5,7 @@ Site web responsive de trois pages pour un musée d'art contemporain fictif, ré
 
 ## Démo en ligne
 
-À compléter après le déploiement : <lien GitHub Pages>
+[https://rio0512.github.io/museum-site/](https://rio0512.github.io/museum-site/)
 
 ## Technologies
 
@@ -31,7 +31,7 @@ Site web responsive de trois pages pour un musée d'art contemporain fictif, ré
 
 1. Téléchargez ou clonez le dépôt :
    ```
-   git clone https://github.com/Rio05/museum-site.git
+   git clone https://github.com/Rio0512/museum-site.git
    ```
 2. Ouvrez `index.html` dans votre navigateur, ou utilisez l'extension Live Server de VS Code.
 
@@ -90,7 +90,7 @@ A responsive three-page website for a fictional contemporary art museum, built w
 
 ## Live demo
 
-To be completed after deployment: <GitHub Pages link>
+[https://rio0512.github.io/museum-site/](https://rio0512.github.io/museum-site/)
 
 ## Technologies
 
@@ -116,7 +116,7 @@ To be completed after deployment: <GitHub Pages link>
 
 1. Download or clone the repository:
    ```
-   git clone https://github.com/Rio05/museum-site.git
+   git clone https://github.com/Rio0512/museum-site.git
    ```
 2. Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
