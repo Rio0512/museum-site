@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Toutes les expositions du musée
+    fictif Onirium, en cours et passées, à filtrer par date ou par artiste. Site de démonstration."
+  >
+    <title>Onirium - Toutes les expositions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css" >
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Onirium</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+          aria-label="Ouvrir le menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="expositions.html#en-cours">Expositions en cours</a></li>
+          <li><a class="nav-link" href="expositions.html#passees">Expositions passées</a></li>
+          <li><a class="nav-link" href="index.html#infos">Informations pratiques</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main" class="container">
+      <h1 class="page-title">Toutes les expositions</h1>
+      <div class="filters" role="group" aria-label="Filtrer les expositions">
+        <div class="filter">
+          <label for="filter-date">Date</label>
+          <select id="filter-date">
+            <option value="all">Toutes les expositions</option>
+            <option value="current">En cours</option>
+            <option value="past">Passées</option>
+          </select>
+        </div>
+        <div class="filter">
+          <label for="filter-artist">Artistes</label>
+          <select id="filter-artist">
+            <option value="all">Tous les artistes</option>
+            <option value="Artiste fictif 1">Artiste fictif 1</option>
+            <option value="Artiste fictif 2">Artiste fictif 2</option>
+            <option value="Artiste fictif 3">Artiste fictif 3</option>
+            <option value="Artiste fictif 4">Artiste fictif 4</option>
+          </select>
+        </div>
+      </div>
+      <div id="no-results" class="no-results" role="status" hidden>
+        <p>Aucune exposition ne correspond à ce filtre.</p>
+        <button type="button" class="btn" id="reset-filters">Réinitialiser les filtres</button>
+      </div>
+      <section id="en-cours" class="section" aria-labelledby="titre-en-cours">
+        <h2 id="titre-en-cours" class="title-underline">Expositions en cours</h2>
+        <div class="expo-list">
+          <article class="upcoming" data-artist="Artiste fictif 1" data-status="current">
+            <img
+              src="img/expositions/expo-1.webp"
+              alt="Salle d'exposition aux murs sombres"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <div class="upcoming-panel">
+              <h3>Matière et songe</h3>
+              <p class="expo-date">Artiste fictif 1 · Du 12 octobre au 28 février</p>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+              </p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+          </article>
+          <article class="upcoming" data-artist="Artiste fictif 2" data-status="current">
+            <img
+              src="img/expositions/expo-2.webp"
+              alt="Installation lumineuse dans une salle"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <div class="upcoming-panel">
+              <h3>Lueurs en orbite</h3>
+              <p class="expo-date">Artiste fictif 2 · Du 5 novembre au 14 mars</p>
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+              </p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+          </article>
+          <article class="upcoming" data-artist="Artiste fictif 3" data-status="current">
+            <img
+              src="img/expositions/expo-3.webp"
+              alt="Installation d'art contemporain dans une salle blanche"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <div class="upcoming-panel">
+              <h3>Orbites intérieures</h3>
+              <p class="expo-date">Artiste fictif 3 · Du 20 mars au 30 juin</p>
+              <p>
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
+                doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore.
+              </p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="passees" class="section" aria-labelledby="titre-passees">
+        <h2 id="titre-passees" class="title-underline">Expositions passées</h2>
+        <div class="expo-list">
+          <article class="upcoming" data-artist="Artiste fictif 4" data-status="past">
+            <img
+              src="img/expositions/expo-4.webp"
+              alt="Œuvre suspendue dans une salle d'exposition"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <div class="upcoming-panel upcoming-panel--plain">
+              <h3>Silences cosmiques</h3>
+              <p class="expo-date">Artiste fictif 4 · Du 6 février au 18 avril</p>
+              <p>
+                Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+              </p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer id="contact" class="site-footer">
+      <div class="container">
+        <ul class="social" aria-label="Réseaux sociaux (liens fictifs)">
+          <li>
+            <a href="#" aria-label="Onirium sur YouTube (lien fictif)">
+              <img src="img/icons/youtube.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Onirium sur Instagram (lien fictif)">
+              <img src="img/icons/instagram.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Onirium sur X (lien fictif)">
+              <img src="img/icons/x.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Onirium sur Facebook (lien fictif)">
+              <img src="img/icons/facebook.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+        </ul>
+        <ul class="partners" aria-label="Partenaires fictifs">
+          <li>
+            <img src="img/partners/partenaire-1.svg" alt="Atelier Nord" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-2.svg" alt="Fondation Aube" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-3.svg" alt="Maison Prisme" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-4.svg" alt="Studio Delta" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-5.svg" alt="Réseau Lumen" width="160" height="38" >
+          </li>
+        </ul>
+        <p class="footer-note">
+          © Onirium. Site fictif de démonstration, créé à des fins d'apprentissage.
+        </p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

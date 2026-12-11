@@ -1,0 +1,21 @@
+{
+  "name": "museum-site",
+  "version": "1.0.0",
+  "description": "[Français](#onirium-fr) | [English](#onirium-en)\r Site web responsive de trois pages pour un musée d'art contemporain fictif, réalisé en HTML, CSS et JavaScript natif. C'est un projet d'apprentissage : j'ai codé mes propres maquettes Figma, en remplaçant tout le contenu par des textes fictifs et des images libres de droits.",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  }
+}

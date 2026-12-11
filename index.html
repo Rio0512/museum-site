@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <meta
+      name="description"
+      content="Onirium, musée fictif
+fd'art contemporain : expositions en cours et à venir, horaires et informations pratiques. Site de démonstration."
+    >
+    <title>Onirium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css" >
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Onirium</a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+          aria-label="Ouvrir le menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <ul class="nav-list" id="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Accueil</a></li>
+          <li><a class="nav-link" href="expositions.html#en-cours">Expositions en cours</a></li>
+          <li><a class="nav-link" href="expositions.html#passees">Expositions passées</a></li>
+          <li><a class="nav-link" href="index.html#infos">Informations pratiques</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">Onirium</h1>
+          <p class="hero-text">Des pensées imaginaires en orbite, dans un monde de matière.</p>
+          <a href="#infos" class="btn">Nous situer</a>
+        </div>
+      </section>
+      <section class="section container" aria-labelledby="titre-en-cours">
+        <h2 id="titre-en-cours" class="title-underline">Expositions en cours</h2>
+
+        <div
+          class="carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Expositions en cours"
+        >
+          <button
+            type="button"
+            class="carousel-btn carousel-prev"
+            aria-label="Exposition précédente"
+          >
+            &lsaquo;
+          </button>
+
+          <div class="carousel-track" tabindex="0">
+            <div class="expo-card" role="group" aria-roledescription="slide" aria-label="1 sur 3">
+              <img
+                src="img/expositions/expo-1.webp"
+                alt="Salle d'exposition aux murs sombres"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <h3>Matière et songe</h3>
+              <p class="expo-date">Du 12 octobre au 28 février</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+
+            <div class="expo-card" role="group" aria-roledescription="slide" aria-label="2 sur 3">
+              <img
+                src="img/expositions/expo-2.webp"
+                alt="Installation lumineuse dans une salle"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <h3>Lueurs en orbite</h3>
+              <p class="expo-date">Du 5 novembre au 14 mars</p>
+              <p>
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.
+              </p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+
+            <div class="expo-card" role="group" aria-roledescription="slide" aria-label="3 sur 3">
+              <img
+                src="img/expositions/expo-4.webp"
+                alt="Œuvre suspendue dans une salle d'exposition"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+              <h3>Silences cosmiques</h3>
+              <p class="expo-date">Du 2 décembre au 10 avril</p>
+              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+              <a href="fiche.html" class="btn">Voir la fiche</a>
+            </div>
+          </div>
+
+          <button type="button" class="carousel-btn carousel-next" aria-label="Exposition suivante">
+            &rsaquo;
+          </button>
+        </div>
+      </section>
+      <section class="section container" aria-labelledby="titre-a-venir">
+        <h2 id="titre-a-venir" class="title-underline">Expositions à venir</h2>
+
+        <article class="upcoming">
+          <img
+            src="img/expositions/expo-3.webp"
+            alt="Installation d'art contemporain dans une salle blanche"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+          <div class="upcoming-panel">
+            <h3>Orbites intérieures</h3>
+            <p class="expo-date">Du 20 mars au 30 juin</p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+              exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <a href="fiche.html" class="btn">Voir la fiche</a>
+          </div>
+        </article>
+      </section>
+      <section id="infos" class="section container" aria-labelledby="titre-infos">
+        <h2 id="titre-infos" class="title-underline">Informations pratiques</h2>
+        <div class="info-grid">
+          <div>
+            <h3>Horaires</h3>
+            <p>Du mercredi au vendredi : 11 h à 19 h</p>
+            <p>Samedi : 14 h à 19 h</p>
+            <p>Entrée libre</p>
+          </div>
+          <div>
+            <h3>Adresse</h3>
+            <address>12 rue des Orbites, 00000 Ville fictive</address>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p><a href="tel:0199001234">01 99 00 12 34</a></p>
+            <p><a href="mailto:contact@example.com">contact@example.com</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact" class="site-footer">
+      <div class="container">
+        <ul class="social" aria-label="Réseaux sociaux (liens fictifs)">
+          <li>
+            <a href="#" aria-label="Onirium sur YouTube (lien fictif)">
+              <img src="img/icons/youtube.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Onirium sur Instagram (lien fictif)">
+              <img src="img/icons/instagram.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Onirium sur X (lien fictif)">
+              <img src="img/icons/x.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Onirium sur facebook (lien fictif)">
+              <img src="img/icons/facebook.svg" alt="" width="32" height="32" >
+            </a>
+          </li>
+        </ul>
+        <ul class="partners" aria-label="Partenaires fictifs">
+          <li>
+            <img src="img/partners/partenaire-1.svg" alt="Atelier Nord" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-2.svg" alt="Fondation Aube" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-3.svg" alt="Maison Prisme" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-4.svg" alt="Studio Delta" width="160" height="38" >
+          </li>
+          <li>
+            <img src="img/partners/partenaire-5.svg" alt="Réseau Lumen" width="160" height="38" >
+          </li>
+        </ul>
+        <p class="footer-note">
+          © Onirium. Site fictif de démonstration, créé à des fins d'apprentissage.
+        </p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
